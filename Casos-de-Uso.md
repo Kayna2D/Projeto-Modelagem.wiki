@@ -626,3 +626,4 @@
 |                                   | 2\. Sistema permite nova          |
 |                                   | consulta.                         |
 +-----------------------------------+-----------------------------------+
+<img width="2355" height="1441" alt="new_uc (1) drawio (1)" src="https://github.com/user-attachments/assets/107cc1c4-7a35-4601-a360-62c61d7ad9da" />
