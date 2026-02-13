@@ -1,3 +1,6 @@
+![new_uc drawio](https://github.com/user-attachments/assets/f08247c0-3fdf-41eb-ab54-b571d933742b)
+
+
 **Descrição dos casos de usos**
 
 <table>
