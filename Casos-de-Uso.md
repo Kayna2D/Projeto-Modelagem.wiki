@@ -767,8 +767,8 @@ Cancelamentos (se houver).
 </tr>
 <tr>
 <td><strong>Fluxo Secundário [FS001]</strong></td>
-<td><p>Nenhum dado encontrado.</p>
-<p>1. Sistema informa que não há registros para os parâmetros informados.</p>
+<td><p>Nenhum registro encontrado.</p>
+<p>1. Sistema informa: “Nenhum registro encontrado para os filtros informados.”</p>
 <p>2. Sistema permite nova consulta.</p></td>
 </tr>
 </tbody>
