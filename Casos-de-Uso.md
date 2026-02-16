@@ -752,12 +752,18 @@ Definir melhores assentos</p>
 <tr>
 <td><strong>Fluxo principal</strong></td>
 <td><p>1. Administrador acessa o sistema.</p>
-<p>2. Administrador seleciona a opção “Gerar relatório”.</p>
-<p>3. Sistema solicita parâmetros (sessão, sala, filme, cinema ou período).</p>
-<p>4. Administrador informa os parâmetros desejados.</p>
-<p>5. Sistema consolida os dados de vendas e renda.</p>
-<p>6. Sistema gera o relatório detalhado.</p>
-<p>7. Sistema exibe relatório na tela e permite exportação.</p></td>
+<p>2. Administrador seleciona a opção “Visualizar histórico”.</p>
+<p>3. Sistema solicita filtros de consulta (período, filme, sessão, sala ou cinema).</p>
+<p>4. Administrador informa os filtros desejados.</p>
+<p>5. Sistema consulta o histórico de reservas e vendas.</p>
+<p>6. Sistema exibe lista detalhada contendo:
+Sessões realizadas;
+Quantidade de ingressos vendidos;
+Quantidade de meias-entradas por categoria;
+Renda obtida;
+Cancelamentos (se houver).
+</p>
+<p>7. Administrador pode selecionar um registro para visualizar detalhes completos.</p></td>
 </tr>
 <tr>
 <td><strong>Fluxo Secundário [FS001]</strong></td>
