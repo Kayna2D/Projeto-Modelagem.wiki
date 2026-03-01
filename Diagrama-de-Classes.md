@@ -1,2 +1,2 @@
 # Diagrama de Classes
-![classes drawio (1)](https://github.com/user-attachments/assets/a917cbe0-cf62-4103-a762-0409846eb80e)
+![diagrama_de_classes_atualizado drawio](https://github.com/user-attachments/assets/dd9a819a-b2ac-4009-8521-9f0b03f10e14)
