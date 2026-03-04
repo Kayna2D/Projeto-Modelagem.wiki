@@ -320,11 +320,10 @@
 2. Sistema exibe mapa de assentos disponíveis.<br />
 3. Cliente escolhe um assento disponível.<br />
 4. Cliente confirma dados pessoais e tipo de ingresso (digital/impresso).<br />
-5. Sistema aplica benefícios automáticos (fidelidade, meia-entrada, etc.) [FS001].<br />
-6. Cliente seleciona forma de pagamento e insere dados.<br />
-7. Sistema processa pagamento. [FS002]<br />
-8. Sistema confirma a compra e emite ingresso.<br />
-9. Sistema envia ingresso por e-mail ou disponibiliza para impressão.
+5. Cliente seleciona forma de pagamento e insere dados.<br />
+6. Sistema processa pagamento. [FS002]<br />
+7. Sistema confirma a compra e emite ingresso.<br />
+8. Sistema envia ingresso por e-mail ou disponibiliza para impressão.
 </tr>
 </thead>
 <tbody>
