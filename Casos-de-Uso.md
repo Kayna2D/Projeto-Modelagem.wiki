@@ -1,4 +1,5 @@
-![new_uc drawio](https://github.com/user-attachments/assets/f08247c0-3fdf-41eb-ab54-b571d933742b)
+![new_uc drawio (1) drawio](https://github.com/user-attachments/assets/3f7a5b49-3b42-48ab-8e29-f53739aef671)
+
 
 
 **Descrição dos casos de usos**
