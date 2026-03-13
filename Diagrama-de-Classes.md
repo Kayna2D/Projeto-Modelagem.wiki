@@ -1,3 +1,3 @@
 # Diagrama de Classes
 
-![diagrama_de_classes_atualizado drawio (1)](https://github.com/user-attachments/assets/68732c4c-7029-4f8f-985d-c056039cdd83)
+![diagrama_de_classes_atualizado drawio](https://github.com/user-attachments/assets/f4acfd24-b968-4651-984f-800a4ab3f2a9)
