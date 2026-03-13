@@ -5,7 +5,7 @@
 
 ## UC_07 - Reservar assento
 
-![reservar_assento drawio](https://github.com/user-attachments/assets/c5cedd8b-a8c7-407a-bf30-1278968caade)
+![reservar_assento drawio](https://github.com/user-attachments/assets/5c5bb5a8-5e1d-471f-9135-b99f0a71dd2c)
 
 
 ## UC_08 - Efetuar pagamento
