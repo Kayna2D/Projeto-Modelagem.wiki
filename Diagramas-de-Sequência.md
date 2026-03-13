@@ -5,27 +5,27 @@
 
 ## UC_07 - Reservar assento
 
-![reservar_assento drawio](https://github.com/user-attachments/assets/61bce5bb-3453-48e3-9194-a22867116a2e)
+![reservar_assento drawio](https://github.com/user-attachments/assets/c5cedd8b-a8c7-407a-bf30-1278968caade)
 
 
 ## UC_08 - Efetuar pagamento
 
-![processar_pagamento drawio](https://github.com/user-attachments/assets/f3815f14-a242-403a-82ca-ee65fd09794f)
+![processar_pagamento drawio (1)](https://github.com/user-attachments/assets/c77660c5-d030-4779-8a42-9388dcac98a2)
 
 
 ## UC_09 - Reservar melhor assento
 
-![reservar_melhor_assento drawio](https://github.com/user-attachments/assets/385a8395-d22c-4624-bc58-498f621baef3)
+![reservar_melhor_assento drawio](https://github.com/user-attachments/assets/5b46a310-068d-43e7-902a-b147d9573491)
 
 
 ## UC_10 - Receber ingresso gratuito
 
-![receber_ingresso_gratuito drawio](https://github.com/user-attachments/assets/63f69d39-b00a-472c-946e-526f1d97605c)
+![receber_ingresso_gratuito drawio](https://github.com/user-attachments/assets/26f57799-c590-4d39-a86f-e02be44151fd)
 
 
 ## UC_11 - Solicitar meia entrada
 
-![solicitar_meia_entrada drawio](https://github.com/user-attachments/assets/54d477b8-0488-42d9-9c04-9922f370d53e)
+![solicitar_meia_entrada drawio](https://github.com/user-attachments/assets/fb8f5de5-4494-4aa2-b40f-c4ec197e97fc)
 
 
 ## UC_12 - Gerenciar conta
