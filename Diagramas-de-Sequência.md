@@ -10,6 +10,12 @@
 
 ![historico_reservas drawio](https://github.com/user-attachments/assets/068f8403-65d7-424b-94e3-024d577ce9dc)
 
+## UC_04 - Fornecer lista de filmes
+
+
+## UC_05 - Receber relatório 
+
+
 ## UC_06 - Consultar filmes e sessões
 
 ![consultar_filmes_sessoes drawio](https://github.com/user-attachments/assets/1b49cee3-4c76-4242-887a-b574c86011f1)
