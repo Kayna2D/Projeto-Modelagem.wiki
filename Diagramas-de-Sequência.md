@@ -13,27 +13,27 @@
 
 ## UC_06 - Consultar filmes e sessões
 
-![consultar_filmes_sessoes drawio](https://github.com/user-attachments/assets/a1c7f3f5-9ff4-4dbb-8bdb-45b2a100edca)
+![consultar_filmes_sessoes drawio](https://github.com/user-attachments/assets/1b49cee3-4c76-4242-887a-b574c86011f1)
 
 
 ## UC_07 - Reservar assento
 
-![reservar_assento drawio](https://github.com/user-attachments/assets/5c5bb5a8-5e1d-471f-9135-b99f0a71dd2c)
+![reservar_assento drawio](https://github.com/user-attachments/assets/6308e5cc-a40e-429e-8d2f-3e87c43391ff)
 
 
 ## UC_08 - Efetuar pagamento
 
-![processar_pagamento drawio (1)](https://github.com/user-attachments/assets/c77660c5-d030-4779-8a42-9388dcac98a2)
+![processar_pagamento drawio](https://github.com/user-attachments/assets/b5d4a53b-d6f6-4d20-9dde-1a1c2fa59430)
 
 
 ## UC_09 - Reservar melhor assento
 
-![reservar_melhor_assento drawio](https://github.com/user-attachments/assets/5b46a310-068d-43e7-902a-b147d9573491)
+![reservar_melhor_assento drawio](https://github.com/user-attachments/assets/55a4a029-e068-45f3-ab23-49b68a1e698d)
 
 
 ## UC_10 - Receber ingresso gratuito
 
-![receber_ingresso_gratuito drawio](https://github.com/user-attachments/assets/26f57799-c590-4d39-a86f-e02be44151fd)
+![receber_ingresso_gratuito drawio](https://github.com/user-attachments/assets/394adaf5-ea12-4cff-bc90-c143c6063aea)
 
 
 ## UC_11 - Solicitar meia entrada
@@ -43,7 +43,7 @@
 
 ## UC_12 - Gerenciar conta
 
-![gerenciar_conta drawio](https://github.com/user-attachments/assets/4973ff05-2194-4431-8933-bceb93f58445)
+![gerenciar_conta drawio](https://github.com/user-attachments/assets/b9cd2c6c-b127-4153-9255-1a763c85baa2)
 
 
 ## UC_13 - Gerenciar filmes, sessões e salas disponíveis
