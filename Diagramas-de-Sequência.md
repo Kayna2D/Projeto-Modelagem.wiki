@@ -12,9 +12,11 @@
 
 ## UC_04 - Fornecer lista de filmes
 
+![fornecer_lista drawio](https://github.com/user-attachments/assets/a529fa53-858b-4274-84b7-0553f7c142d5)
 
 ## UC_05 - Receber relatório 
 
+![receber_relatorio drawio](https://github.com/user-attachments/assets/4e1d4d16-afd2-47ee-bb8a-909612834926)
 
 ## UC_06 - Consultar filmes e sessões
 
