@@ -332,13 +332,6 @@
 </table></td>
 </tr>
 <tr>
-<td><strong>Fluxo Secundário [FS001]</strong></td>
-<td><p>Cliente é beneficiário de meia-entrada</p>
-<p>1. Sistema solicita comprovação (documento digital ou seleção de categoria).</p>
-<p>2. Cliente anexa comprovante ou seleciona categoria.</p>
-<p>3. Sistema aplica desconto e prossegue com pagamento.</p></td>
-</tr>
-<tr>
 <td><strong>Fluxo Secundário [FS002]</strong></td>
 <td><p>Pagamento recusado</p>
 <p>1. Sistema informa: “Pagamento não autorizado.”</p>
