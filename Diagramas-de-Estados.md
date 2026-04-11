@@ -22,3 +22,8 @@
 
 ![pagamento drawio](https://github.com/user-attachments/assets/17d1efd3-e560-404b-89a3-203deef79e18)
 
+
+## AdmSistema
+[adm_sistema (1).drawio](https://github.com/user-attachments/files/26648354/adm_sistema.1.drawio)
+
+
