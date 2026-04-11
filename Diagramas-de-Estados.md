@@ -24,6 +24,6 @@
 
 
 ## AdmSistema
-[adm_sistema (1).drawio](https://github.com/user-attachments/files/26648354/adm_sistema.1.drawio)
 
+<img width="911" height="404" alt="adm_sistema 1 drawio" src="https://github.com/user-attachments/assets/cc97bc08-2a24-4c27-846a-0339c9a68bc6" />
 
