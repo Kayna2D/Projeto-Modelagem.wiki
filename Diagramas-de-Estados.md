@@ -47,3 +47,24 @@
 
 <img width="912" height="417" alt="filme drawio" src="https://github.com/user-attachments/assets/15395646-4222-44f5-8f15-823ebfe1e2f2" />
 
+
+## AdmCinema
+
+<img width="912" height="370" alt="AdmCinema drawio" src="https://github.com/user-attachments/assets/220b7868-8e00-477f-8952-7b65638678ae" />
+
+
+## Assento
+
+<img width="751" height="355" alt="assento drawio" src="https://github.com/user-attachments/assets/6990391f-b3d4-430b-8fb4-9cfc9a487d5c" />
+
+
+## Relatorio
+
+<img width="741" height="370" alt="Relatório drawio" src="https://github.com/user-attachments/assets/0fc5db0f-62a8-4f4f-8c78-0ac6346f9955" />
+
+
+##  ListaAncine
+
+<img width="771" height="255" alt="listaAncine drawio" src="https://github.com/user-attachments/assets/b3b3b7af-2688-439e-acc2-fa2379759c82" />
+
+
