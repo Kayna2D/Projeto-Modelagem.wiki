@@ -6,4 +6,4 @@
 
 
 ## Cadastro de Filme
-<img width="998" height="2651" alt="diagrama_atividade_cadastro_filme drawio (1)" src="https://github.com/user-attachments/assets/ed38fed3-a4aa-44d1-bee9-83f0276456d5" />
+<img width="1003" height="2651" alt="diagrama_atividade_cadastro_filme drawio" src="https://github.com/user-attachments/assets/cb7f86ef-6fa4-4484-8a99-2c4d4cd1783b" />
